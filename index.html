@@ -434,14 +434,7 @@
 
   function buildMessage(){
     const v = k => document.getElementById(fields[k].el).value.trim();
-    return `Olá, E² Contábil! Gostaria de uma proposta.\n\n`+
-      `Nome: ${v('nome')}\n`+
-      `E-mail: ${v('email')}\n`+
-      `Telefone: ${v('tel')}\n`+
-      `Estado: ${v('uf')}\n`+
-      `Cidade: ${v('cidade')}\n`+
-      `Serviço: ${v('servico')}\n`+
-      `Tipo de negócio: ${v('negocio')}`;
+    return `Olá, E² Contábil! Meu nome é ${v('nome')} e gostaria de saber mais sobre ${v('servico')}.`;
   }
 
   function sendWhats(){
